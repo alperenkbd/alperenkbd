@@ -3,11 +3,13 @@
 
 ![](https://media.giphy.com/media/27c7Jo2GU5tpCEQT0y/giphy.gif)
 
-- 🔭 I’m currently doing my master's degree in Advanced computer science at University Of Hull
-- 🌱 I’m currently learning VR, Gamification, dependable reactive real time systems
-- 👯 I’m looking to collaborate on any project that I can contribute
-- 💬 Ask me about everything you wonder
-- 📫 How to reach me: alperen_kabadayi@hotmail.com
+- 🎓 MSc Advanced Computer Science graduate from the University of Hull (Distinction).
+- 💻 Software Engineer with experience in .NET, C#, SQL, React Native, and enterprise software development.
+- 🏭 Interested in Industrial Software, AI/ML, Enterprise Systems, and Digital Transformation.
+- 🥽 Exploring Virtual Reality, Gamification, and Intelligent Systems.
+- 🤝 Open to interesting projects, collaborations, and new opportunities.
+- 📫 Reach me at: alperen_kabadayi@hotmail.com
+- 🌐 Website: https://alperenkabadayi.online
 <details>
   <summary>Tools</summary>
 <img height=50 
