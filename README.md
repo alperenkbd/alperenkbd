@@ -1,7 +1,7 @@
 ## Hi there 👋 I'm Alperen,
 ## An enthusiast software developer 🕹️
 
-![](https://media.giphy.com/media/27c7Jo2GU5tpCEQT0y/giphy.gif)
+![](https://media3.giphy.com/media/v1.Y2lkPTc5MGI3NjExcWxxeGs4MGplaTRmcDN2Z3Q4MG9sOWFibGp0OTB6dmV6Z2FqZmRjcSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/3ogwFGEHrVxusDbDjO/giphy.gif)
 
 - 🎓 MSc Advanced Computer Science graduate from the University of Hull (Distinction).
 - 💻 Software Engineer with experience in .NET, C#, SQL, React Native, and enterprise software development.
